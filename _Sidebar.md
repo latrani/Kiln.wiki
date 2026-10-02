@@ -1,0 +1,13 @@
+# Kiln docs
+
+> **AI-generated.** Claude wrote these pages from Kiln's code and earlier README. If something here is wrong, please [open an issue](https://github.com/latrani/Kiln/issues).
+
+- [Setting up Kiln](setup): installing, adding worlds and characters, where files live
+- [Using Kiln](using): keys, mouse, commands, paging, command-line tools
+- [Log mode](log-mode): browsing, filtering and exporting logs
+- [Logs](logs): log files, folders and name templates
+- [Configuration](configuration): every setting, and server certificates
+- [Rules](rules): tagging lines, attention and quiet, core tags
+- [Themes](themes): colors, palettes, light and dark, the role list
+- [Notifications](notifications): desktop notifications, presence, tmux and ssh
+- [Releasing](releasing): cutting a release (for maintainers)
