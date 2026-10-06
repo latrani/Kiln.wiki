@@ -11,3 +11,5 @@
 - [Themes](themes): colors, palettes, light and dark, the role list
 - [Notifications](notifications): desktop notifications, presence, tmux and ssh
 - [Releasing](releasing): cutting a release (for maintainers)
+- [Web build](web-dev): running Kiln in a browser locally, and its tests (for developers)
+- [Web relay](web-relay): running kiln-relay, its allowlist, nginx and systemd (for operators)
