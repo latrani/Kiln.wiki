@@ -7,7 +7,7 @@
 - [Log mode](log-mode): browsing, filtering and exporting logs
 - [Logs](logs): log files, folders and name templates
 - [Configuration](configuration): every setting, and server certificates
-- [Rules](rules): tagging lines, priority and quiet, core tags
+- [Rules](rules): tagging lines, priority and quiet, tags and their looks
 - [Themes](themes): colors, palettes, light and dark, the role list
 - [Notifications](notifications): desktop notifications, presence, tmux and ssh
 - [Releasing](releasing): cutting a release (for maintainers)
