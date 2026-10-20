@@ -3,6 +3,7 @@
 > **AI-generated.** Claude wrote these pages from Kiln's code and earlier README. If something here is wrong, please [open an issue](https://github.com/latrani/Kiln/issues).
 
 - [Setting up Kiln](setup): installing, adding worlds and characters, where files live
+- [Desktop Kiln](desktop): installing the desktop app, and what to expect while it's unsigned
 - [Using Kiln](using): keys, mouse, commands, paging, command-line tools
 - [Log mode](log-mode): browsing, filtering and exporting logs
 - [Logs](logs): log files, folders and name templates
